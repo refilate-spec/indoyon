@@ -1,1 +1,39 @@
+[
+  {
+    "id": "category-digital-banking",
+    "slug": "digital-banking",
+    "contentType": "category",
+    "canonicalPath": "#/category/digital-banking",
+    "shareEnabled": true,
+    "name": "Digital Banking",
+    "description": "Neobanking infrastructure, Video KYC workflows, deposit insurance, and modern account management."
+  },
+  {
+    "id": "category-payments-upi",
+    "slug": "payments-upi",
+    "contentType": "category",
+    "canonicalPath": "#/category/payments-upi",
+    "shareEnabled": true,
+    "name": "Payments & UPI",
+    "description": "NPCI payment rails, UPI security hygiene, fraud prevention, and digital transaction protocols."
+  },
+  {
+    "id": "category-credit-cards",
+    "slug": "credit-cards",
+    "contentType": "category",
+    "canonicalPath": "#/category/credit-cards",
+    "shareEnabled": true,
+    "name": "Credit & Credit Score",
+    "description": "Credit card billing cycles, credit utilization ratios, CIBIL score mechanics, and responsible borrowing."
+  },
+  {
+    "id": "category-smart-savings",
+    "slug": "smart-savings",
+    "contentType": "category",
+    "canonicalPath": "#/category/smart-savings",
+    "shareEnabled": true,
+    "name": "Savings & Wealth",
+    "description": "High-yield savings structures, digital gold risk analysis, fee transparency, and personal liquidity."
+  }
+]
 
