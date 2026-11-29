@@ -1,1 +1,477 @@
+<!-- =========================================================================
+     DIGITAL FINANCE HUB — Standalone Blogger-Compatible Version
+     - Zero external JSON fetch dependencies (datasets inlined safely)
+     - Zero ES module imports (classic script execution compatible with Blogger)
+     - Scoped CSS under #dfh-app so Blogger's theme styles are never broken
+     - Supports ?share=<id> & hash routes, search, filters, compare (max 3),
+       product/article detail views, daily offers, and safe DOM rendering.
+     ========================================================================= -->
+<div id="dfh-app">
+  <style>
+    #dfh-app {
+      --dfh-navy: #102A43;
+      --dfh-blue: #2563EB;
+      --dfh-blue-hover: #1D4ED8;
+      --dfh-emerald: #10B981;
+      --dfh-emerald-dark: #059669;
+      --dfh-bg: #F8FAFC;
+      --dfh-card: #FFFFFF;
+      --dfh-text: #172B4D;
+      --dfh-secondary: #64748B;
+      --dfh-border: #E2E8F0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--dfh-bg);
+      color: var(--dfh-text);
+      line-height: 1.6;
+      border: 1px solid var(--dfh-border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    #dfh-app *, #dfh-app *::before, #dfh-app *::after { box-sizing: border-box; }
+    #dfh-app .dfh-container { max-width: 1180px; margin: 0 auto; padding: 0 1.1rem; }
+    #dfh-app .dfh-header { background: #FFFFFF; border-bottom: 1px solid var(--dfh-border); position: sticky; top: 0; z-index: 30; }
+    #dfh-app .dfh-header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem 0; }
+    #dfh-app .dfh-brand { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 800; color: var(--dfh-navy); text-decoration: none; }
+    #dfh-app .dfh-badge-logo { background: var(--dfh-navy); color: #FFF; padding: 0.28rem 0.5rem; border-radius: 7px; font-size: 0.78rem; }
+    #dfh-app .dfh-nav { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    #dfh-app .dfh-nav-btn { background: transparent; border: none; padding: 0.4rem 0.65rem; border-radius: 8px; font-weight: 600; font-size: 0.85rem; color: var(--dfh-text); cursor: pointer; text-decoration: none; }
+    #dfh-app .dfh-nav-btn:hover, #dfh-app .dfh-nav-btn.is-active { background: #EFF6FF; color: var(--dfh-blue); }
+    #dfh-app .dfh-hero { background: linear-gradient(135deg, #102A43 0%, #1E40AF 100%); color: #FFF; padding: 2.25rem 0; }
+    #dfh-app .dfh-hero h1 { font-size: clamp(1.6rem, 3vw, 2.35rem); font-weight: 800; margin: 0; color: #FFF; line-height: 1.2; }
+    #dfh-app .dfh-hero p { color: #CBD5E1; margin: 0.65rem 0 1.1rem; max-width: 62ch; }
+    #dfh-app .dfh-search-row { display: flex; flex-wrap: wrap; gap: 0.5rem; max-width: 620px; }
+    #dfh-app .dfh-input, #dfh-app .dfh-select { padding: 0.55rem 0.75rem; border-radius: 9px; border: 1px solid var(--dfh-border); background: #FFF; color: var(--dfh-text); font-size: 0.88rem; }
+    #dfh-app .dfh-input { flex: 1; min-width: 200px; }
+    #dfh-app .dfh-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; padding: 0.5rem 0.9rem; border-radius: 9px; font-size: 0.84rem; font-weight: 600; border: 1px solid transparent; cursor: pointer; text-decoration: none; }
+    #dfh-app .dfh-btn-primary { background: var(--dfh-blue); color: #FFF; }
+    #dfh-app .dfh-btn-emerald { background: var(--dfh-emerald); color: #FFF; }
+    #dfh-app .dfh-btn-ghost { background: #F1F5F9; color: var(--dfh-text); border-color: var(--dfh-border); }
+    #dfh-app .dfh-sec { padding: 1.75rem 0; }
+    #dfh-app .dfh-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-top: 1rem; }
+    #dfh-app .dfh-card { background: #FFF; border: 1px solid var(--dfh-border); border-radius: 14px; padding: 1.1rem; display: flex; flex-direction: column; }
+    #dfh-app .dfh-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.18rem 0.5rem; border-radius: 6px; background: #EFF6FF; color: var(--dfh-blue); margin-bottom: 0.45rem; width: fit-content; }
+    #dfh-app .dfh-card h3 { margin: 0 0 0.35rem; font-size: 1.02rem; color: var(--dfh-navy); }
+    #dfh-app .dfh-card p { margin: 0 0 0.75rem; font-size: 0.86rem; color: var(--dfh-secondary); flex: 1; }
+    #dfh-app .dfh-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: auto; }
+    #dfh-app .dfh-box { background: #FFF; border: 1px solid var(--dfh-border); border-radius: 14px; padding: 1.35rem; margin-top: 1rem; }
+    #dfh-app .dfh-table-wrap { overflow-x: auto; }
+    #dfh-app .dfh-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    #dfh-app .dfh-table th, #dfh-app .dfh-table td { padding: 0.65rem; border-bottom: 1px solid var(--dfh-border); text-align: left; }
+    #dfh-app .dfh-footer { background: var(--dfh-navy); color: #CBD5E1; padding: 1.5rem 0; font-size: 0.82rem; margin-top: 2rem; }
+    #dfh-app .dfh-banner { background: #ECFDF5; border: 1px solid #A7F3D0; color: #065F46; padding: 0.75rem 1rem; border-radius: 10px; margin-bottom: 1rem; font-size: 0.85rem; }
+  </style>
+
+  <header class="dfh-header">
+    <div class="dfh-container dfh-header-inner">
+      <a href="#/" class="dfh-brand"><span class="dfh-badge-logo">DFH</span><span>Digital Finance Hub</span></a>
+      <nav class="dfh-nav" aria-label="Blogger Embedded Navigation">
+        <a href="#/" class="dfh-nav-btn">Home</a>
+        <a href="#/explore" class="dfh-nav-btn">Products</a>
+        <a href="#/articles" class="dfh-nav-btn">Articles</a>
+        <a href="#/compare" class="dfh-nav-btn" id="dfh-blg-cmp-link">Compare (0)</a>
+        <a href="#/trust-center" class="dfh-nav-btn">Trust Center</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="dfh-blg-main"></main>
+
+  <footer class="dfh-footer">
+    <div class="dfh-container">
+      <p style="margin:0 0 0.35rem;color:#FFF;font-weight:700;">Digital Finance Hub — Informational Discovery &amp; Financial Education</p>
+      <p style="margin:0;">We do not open bank accounts, issue loans/credit cards, or collect Aadhaar, PAN, OTP, PIN, or banking passwords. Always verify live terms on official provider websites.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var INLINE_DATA = {
+        products: [
+          {
+            id: 'product-paytm-upi-001',
+            contentType: 'product',
+            name: 'Paytm UPI & QR Payments',
+            provider: 'One97 Communications (Paytm)',
+            category: 'Instant UPI',
+            categorySlug: 'instant-upi',
+            summary: 'Instant bank-to-bank UPI transfers, UPI Lite small-value payments, and utility bill management.',
+            officialUrl: 'https://paytm.com',
+            minBalance: '₹0 (Linked Bank Dependent)',
+            annualFee: '₹0',
+            highlight: 'UPI Lite & RuPay Credit on UPI'
+          },
+          {
+            id: 'product-kotak-811-007',
+            contentType: 'product',
+            name: 'Kotak 811 Digital Zero-Balance Account',
+            provider: 'Kotak Mahindra Bank',
+            category: 'Zero-Balance Accounts',
+            categorySlug: 'zero-balance-accounts',
+            summary: 'Full-KYC digital savings account with zero minimum balance requirement and instant virtual debit card.',
+            officialUrl: 'https://www.kotak.com',
+            minBalance: '₹0',
+            annualFee: '₹0 (Virtual Card)',
+            highlight: 'Video KYC + Instant Virtual Card'
+          },
+          {
+            id: 'product-onecard-credit-009',
+            contentType: 'product',
+            name: 'OneCard Mobile-First Credit Card',
+            provider: 'FPL Technologies (Partner Banks)',
+            category: 'Credit Cards',
+            categorySlug: 'credit-cards',
+            summary: 'App-controlled co-branded metal credit card with real-time spend controls and secured FD-backed option.',
+            officialUrl: 'https://www.getonecard.app',
+            minBalance: 'N/A (FD option per partner bank)',
+            annualFee: '₹0',
+            highlight: 'App-First Controls + FD Option'
+          },
+          {
+            id: 'product-au-savings-005',
+            contentType: 'product',
+            name: 'AU Digital Savings & Smart Yield Account',
+            provider: 'AU Small Finance Bank',
+            category: 'Smart Savings',
+            categorySlug: 'smart-savings',
+            summary: 'Monthly interest payout savings account with tiered interest slabs and digital Video KYC onboarding.',
+            officialUrl: 'https://www.aubank.in',
+            minBalance: 'Variant Dependent',
+            annualFee: 'Card Tier Dependent',
+            highlight: 'Monthly Interest Payouts'
+          }
+        ],
+        articles: [
+          {
+            id: 'article-upi-safety-001',
+            contentType: 'article',
+            title: 'UPI Safety Handbook: Prevent Collect-Request & QR Scams',
+            category: 'Payments & UPI',
+            readingTime: '5 min read',
+            summary: 'You never need to enter your UPI PIN or scan a QR code to receive money. Learn essential UPI hygiene.',
+            body: [
+              'Entering a UPI PIN only authorizes money leaving your bank account. Never approve unknown collect requests.',
+              'Consider linking a dedicated secondary zero-balance account for everyday QR payments to ring-fence your primary savings.'
+            ]
+          },
+          {
+            id: 'article-zero-balance-001',
+            contentType: 'article',
+            title: 'Zero-Balance Savings Accounts: True Zero-AMB vs Fine Print',
+            category: 'Digital Banking',
+            readingTime: '5 min read',
+            summary: 'How to check virtual vs physical debit card charges, Video KYC deadlines, and BSBDA limits.',
+            body: [
+              'Many digital zero-balance accounts offer a free virtual debit card while charging an annual fee for an optional physical card.',
+              'Complete Video KYC within 12 months of opening a limited-KYC OTP account to remove regulatory balance caps.'
+            ]
+          },
+          {
+            id: 'article-credit-score-001',
+            contentType: 'article',
+            title: 'Credit Score Education: 5 Factors Shaping Your CIBIL Score',
+            category: 'Credit & Credit Score',
+            readingTime: '5 min read',
+            summary: 'Understand payment history, keeping utilization below 30%, and soft vs hard inquiries.',
+            body: [
+              'On-time full repayment of credit card bills and EMIs is the strongest positive driver of your credit score.',
+              'Checking your own score is a soft inquiry and does not reduce your credit score.'
+            ]
+          }
+        ],
+        offers: [
+          {
+            id: 'offer-digital-savings-001',
+            contentType: 'offer',
+            title: '2026 Zero-Balance & Digital Savings Comparison Checklist',
+            description: 'Compare Video KYC requirements, DICGC ₹5 lakh insurance coverage, and debit card fee schedules before applying.',
+            endDate: '2027-12-31'
+          }
+        ]
+      };
+
+      var compareIds = [];
+      try {
+        compareIds = JSON.parse(localStorage.getItem('dfh_blogger_cmp') || '[]');
+      } catch (e) { compareIds = []; }
+
+      function saveCmp() {
+        try { localStorage.setItem('dfh_blogger_cmp', JSON.stringify(compareIds)); } catch (e) {}
+        var link = document.getElementById('dfh-blg-cmp-link');
+        if (link) link.textContent = 'Compare (' + compareIds.length + ')';
+      }
+
+      function el(tag, attrs, children) {
+        var node = document.createElement(tag);
+        if (attrs) {
+          Object.keys(attrs).forEach(function (k) {
+            if (k === 'className') node.className = attrs[k];
+            else if (k.indexOf('on') === 0 && typeof attrs[k] === 'function') {
+              node.addEventListener(k.slice(2).toLowerCase(), attrs[k]);
+            } else node.setAttribute(k, attrs[k]);
+          });
+        }
+        (Array.isArray(children) ? children : [children]).forEach(function (c) {
+          if (c === null || c === undefined) return;
+          if (typeof c === 'string' || typeof c === 'number') node.appendChild(document.createTextNode(String(c)));
+          else if (c instanceof Node) node.appendChild(c);
+        });
+        return node;
+      }
+
+      function safeUrl(u) {
+        try {
+          var parsed = new URL(u);
+          return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : 'https://www.rbi.org.in';
+        } catch (e) { return 'https://www.rbi.org.in'; }
+      }
+
+      function buildShareLink(id) {
+        var base = window.location.href.split('#')[0].split('?')[0];
+        return base + '?share=' + encodeURIComponent(id);
+      }
+
+      function shareItem(id, title) {
+        var url = buildShareLink(id);
+        if (navigator.share) {
+          navigator.share({ title: title, url: url }).catch(function () {});
+          return;
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            alert('Share link copied: ' + url);
+          }).catch(function () {
+            prompt('Copy Share Link:', url);
+          });
+        } else {
+          prompt('Copy Share Link:', url);
+        }
+      }
+
+      function toggleCmp(id) {
+        var idx = compareIds.indexOf(id);
+        if (idx !== -1) compareIds.splice(idx, 1);
+        else {
+          if (compareIds.length >= 3) { alert('Maximum 3 products can be compared.'); return; }
+          compareIds.push(id);
+        }
+        saveCmp();
+        render();
+      }
+
+      function renderProductCard(p) {
+        var selected = compareIds.indexOf(p.id) !== -1;
+        return el('article', { className: 'dfh-card' }, [
+          el('span', { className: 'dfh-tag' }, p.category),
+          el('h3', {}, p.name),
+          el('p', {}, p.provider + ' — ' + p.summary),
+          el('div', { className: 'dfh-actions' }, [
+            el('a', { href: '#/product/' + encodeURIComponent(p.id), className: 'dfh-btn dfh-btn-primary' }, 'Details'),
+            el('button', { type: 'button', className: 'dfh-btn ' + (selected ? 'dfh-btn-emerald' : 'dfh-btn-ghost'), onClick: function () { toggleCmp(p.id); } }, selected ? 'Compared ✓' : 'Compare'),
+            el('button', { type: 'button', className: 'dfh-btn dfh-btn-ghost', onClick: function () { shareItem(p.id, p.name); } }, 'Share')
+          ])
+        ]);
+      }
+
+      function renderArticleCard(a) {
+        return el('article', { className: 'dfh-card' }, [
+          el('span', { className: 'dfh-tag' }, a.category + ' • ' + a.readingTime),
+          el('h3', {}, a.title),
+          el('p', {}, a.summary),
+          el('div', { className: 'dfh-actions' }, [
+            el('a', { href: '#/article/' + encodeURIComponent(a.id), className: 'dfh-btn dfh-btn-primary' }, 'Read Guide'),
+            el('button', { type: 'button', className: 'dfh-btn dfh-btn-ghost', onClick: function () { shareItem(a.id, a.title); } }, 'Share')
+          ])
+        ]);
+      }
+
+      function render() {
+        saveCmp();
+        var main = document.getElementById('dfh-blg-main');
+        main.textContent = '';
+
+        var params = new URLSearchParams(window.location.search || '');
+        var shareId = params.get('share');
+        var hash = window.location.hash || '#/';
+
+        if (shareId && (hash === '' || hash === '#/')) {
+          var foundP = INLINE_DATA.products.find(function (x) { return x.id === shareId; });
+          if (foundP) { hash = '#/product/' + encodeURIComponent(foundP.id); }
+          else {
+            var foundA = INLINE_DATA.articles.find(function (x) { return x.id === shareId; });
+            if (foundA) { hash = '#/article/' + encodeURIComponent(foundA.id); }
+            else {
+              var foundO = INLINE_DATA.offers.find(function (x) { return x.id === shareId; });
+              if (foundO) { hash = '#/offer/' + encodeURIComponent(foundO.id); }
+              else {
+                main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, [
+                  el('div', { className: 'dfh-box' }, [
+                    el('h2', {}, 'Invalid Share ID'),
+                    el('p', {}, 'No matching product, guide, or spotlight found for ID: ' + shareId),
+                    el('a', { href: '#/', className: 'dfh-btn dfh-btn-primary' }, 'Go Home')
+                  ])
+                ]));
+                return;
+              }
+            }
+          }
+        }
+
+        if (hash.indexOf('#/product/') === 0) {
+          var pid = decodeURIComponent(hash.replace('#/product/', ''));
+          var prod = INLINE_DATA.products.find(function (x) { return x.id === pid; });
+          if (!prod) { main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, 'Product not found.')); return; }
+          main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, [
+            el('a', { href: '#/', className: 'dfh-btn dfh-btn-ghost' }, '← Back'),
+            el('div', { className: 'dfh-box' }, [
+              el('span', { className: 'dfh-tag' }, prod.category + ' • ID: ' + prod.id),
+              el('h2', {}, prod.name),
+              el('p', {}, 'Provider: ' + prod.provider),
+              el('p', {}, prod.summary),
+              el('p', {}, 'Min Balance: ' + prod.minBalance + ' | Indicative Fee: ' + prod.annualFee),
+              el('div', { className: 'dfh-actions' }, [
+                el('a', { href: safeUrl(prod.officialUrl), target: '_blank', rel: 'noopener noreferrer', className: 'dfh-btn dfh-btn-emerald' }, 'Visit Official Portal'),
+                el('button', { type: 'button', className: 'dfh-btn dfh-btn-primary', onClick: function () { shareItem(prod.id, prod.name); } }, 'Share Permanent Link')
+              ])
+            ])
+          ]));
+          return;
+        }
+
+        if (hash.indexOf('#/article/') === 0) {
+          var aid = decodeURIComponent(hash.replace('#/article/', ''));
+          var art = INLINE_DATA.articles.find(function (x) { return x.id === aid; });
+          if (!art) { main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, 'Article not found.')); return; }
+          main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, [
+            el('a', { href: '#/articles', className: 'dfh-btn dfh-btn-ghost' }, '← All Guides'),
+            el('div', { className: 'dfh-box' }, [
+              el('span', { className: 'dfh-tag' }, art.category + ' • ' + art.readingTime + ' • ID: ' + art.id),
+              el('h2', {}, art.title),
+              el('p', {}, art.summary)
+            ].concat(art.body.map(function (para) { return el('p', {}, para); })).concat([
+              el('button', { type: 'button', className: 'dfh-btn dfh-btn-primary', onClick: function () { shareItem(art.id, art.title); } }, 'Share Guide')
+            ]))
+          ]));
+          return;
+        }
+
+        if (hash.indexOf('#/offer/') === 0) {
+          var oid = decodeURIComponent(hash.replace('#/offer/', ''));
+          var off = INLINE_DATA.offers.find(function (x) { return x.id === oid; }) || INLINE_DATA.offers[0];
+          main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, [
+            el('div', { className: 'dfh-box' }, [
+              el('span', { className: 'dfh-tag' }, 'Spotlight ID: ' + off.id),
+              el('h2', {}, off.title),
+              el('p', {}, off.description),
+              el('p', {}, 'Valid through: ' + off.endDate),
+              el('a', { href: '#/explore', className: 'dfh-btn dfh-btn-primary' }, 'Explore Products')
+            ])
+          ]));
+          return;
+        }
+
+        if (hash === '#/compare') {
+          var selectedList = compareIds.map(function (id) {
+            return INLINE_DATA.products.find(function (p) { return p.id === id; });
+          }).filter(Boolean);
+
+          var box = el('div', { className: 'dfh-container dfh-sec' }, [
+            el('h2', {}, 'Compare Products (' + selectedList.length + '/3)')
+          ]);
+
+          if (!selectedList.length) {
+            box.appendChild(el('div', { className: 'dfh-box' }, [
+              el('p', {}, 'No products selected yet. Return to Products and click Compare on up to 3 items.'),
+              el('a', { href: '#/explore', className: 'dfh-btn dfh-btn-primary' }, 'Browse Products')
+            ]));
+          } else {
+            var tbl = el('table', { className: 'dfh-table' }, [
+              el('thead', {}, [
+                el('tr', {}, [el('th', {}, 'Criteria')].concat(selectedList.map(function (p) { return el('th', {}, p.name); })))
+              ]),
+              el('tbody', {}, [
+                el('tr', {}, [el('td', {}, 'Provider')].concat(selectedList.map(function (p) { return el('td', {}, p.provider); }))),
+                el('tr', {}, [el('td', {}, 'Min Balance')].concat(selectedList.map(function (p) { return el('td', {}, p.minBalance); }))),
+                el('tr', {}, [el('td', {}, 'Indicative Fee')].concat(selectedList.map(function (p) { return el('td', {}, p.annualFee); }))),
+                el('tr', {}, [el('td', {}, 'Highlight')].concat(selectedList.map(function (p) { return el('td', {}, p.highlight); })))
+              ])
+            ]);
+            box.appendChild(el('div', { className: 'dfh-box dfh-table-wrap' }, [tbl]));
+          }
+          main.appendChild(box);
+          return;
+        }
+
+        if (hash === '#/trust-center') {
+          main.appendChild(el('div', { className: 'dfh-container dfh-sec' }, [
+            el('div', { className: 'dfh-box' }, [
+              el('h2', {}, 'Trust & Transparency Center'),
+              el('p', {}, 'Digital Finance Hub is an independent educational discovery directory. We do not open bank accounts, issue credit, or collect sensitive personal identifiers (Aadhaar, PAN, OTP, PIN, passwords).'),
+              el('p', {}, 'Always confirm current interest slabs, fees, and Key Fact Statements (KFS) directly on the official provider portal.')
+            ])
+          ]));
+          return;
+        }
+
+        // Home / Explore / Articles view with live search & category filter
+        var searchInput = el('input', { type: 'search', className: 'dfh-input', placeholder: 'Search UPI, zero-balance, credit card, CIBIL...' });
+        var catSelect = el('select', { className: 'dfh-select' }, [
+          el('option', { value: 'all' }, 'All Categories'),
+          el('option', { value: 'instant-upi' }, 'Instant UPI'),
+          el('option', { value: 'zero-balance-accounts' }, 'Zero-Balance Accounts'),
+          el('option', { value: 'credit-cards' }, 'Credit Cards'),
+          el('option', { value: 'smart-savings' }, 'Smart Savings')
+        ]);
+
+        var prodGrid = el('div', { className: 'dfh-grid' });
+        var artGrid = el('div', { className: 'dfh-grid' });
+
+        function refreshLists() {
+          var q = searchInput.value.toLowerCase().trim();
+          var cat = catSelect.value;
+          prodGrid.textContent = '';
+          INLINE_DATA.products.filter(function (p) {
+            if (cat !== 'all' && p.categorySlug !== cat) return false;
+            if (q && (p.name + ' ' + p.provider + ' ' + p.summary).toLowerCase().indexOf(q) === -1) return false;
+            return true;
+          }).forEach(function (p) { prodGrid.appendChild(renderProductCard(p)); });
+
+          artGrid.textContent = '';
+          INLINE_DATA.articles.filter(function (a) {
+            if (q && (a.title + ' ' + a.summary + ' ' + a.category).toLowerCase().indexOf(q) === -1) return false;
+            return true;
+          }).forEach(function (a) { artGrid.appendChild(renderArticleCard(a)); });
+        }
+
+        searchInput.addEventListener('input', refreshLists);
+        catSelect.addEventListener('change', refreshLists);
+
+        main.appendChild(el('section', { className: 'dfh-hero' }, [
+          el('div', { className: 'dfh-container' }, [
+            el('h1', {}, 'Smarter Financial Choices. Simpler Banking.'),
+            el('p', {}, 'Explore digital banking services, payment solutions, credit products, financial guides, and smart savings options in one transparent destination.'),
+            el('div', { className: 'dfh-search-row' }, [searchInput, catSelect])
+          ])
+        ]));
+
+        var contentWrap = el('div', { className: 'dfh-container dfh-sec' }, [
+          el('div', { className: 'dfh-banner' }, [
+            el('strong', {}, 'Daily Spotlight: '),
+            el('span', {}, INLINE_DATA.offers[0].title + ' — '),
+            el('a', { href: '#/offer/' + encodeURIComponent(INLINE_DATA.offers[0].id) }, 'View Spotlight')
+          ]),
+          el('h2', { style: 'margin:0;color:#102A43;' }, 'Featured Digital Finance Products'),
+          prodGrid,
+          el('h2', { style: 'margin:2rem 0 0;color:#102A43;' }, 'Financial Education Guides'),
+          artGrid
+        ]);
+
+        main.appendChild(contentWrap);
+        refreshLists();
+      }
+
+      window.addEventListener('hashchange', render);
+      render();
+    })();
+  </script>
+</div>
 
