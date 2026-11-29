@@ -1,1 +1,59 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Finance Hub — Smarter Financial Choices. Simpler Banking.</title>
+  <meta name="description" content="Explore digital banking services, payment solutions, credit products, financial guides, and smart savings options in one transparent destination." />
+  <link rel="canonical" href="https://digitalfinancehub.example.com/" />
+
+  <!-- Open Graph & Twitter Card Static Metadata -->
+  <meta property="og:site_name" content="Digital Finance Hub" />
+  <meta property="og:title" content="Digital Finance Hub — Smarter Financial Choices. Simpler Banking." />
+  <meta property="og:description" content="Explore digital banking services, payment solutions, credit products, financial guides, and smart savings options in one transparent destination." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://digitalfinancehub.example.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Digital Finance Hub — Smarter Financial Choices. Simpler Banking." />
+  <meta name="twitter:description" content="Compare digital banking services, UPI apps, credit cards, and financial education guides." />
+
+  <!-- Typography: Inter & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & DaisyUI CDN (Scoped & Non-Intrusive) -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Scoped Application Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div id="dfh-app">
+    <header id="dfh-site-header" class="dfh-header"></header>
+    <main id="dfh-main-content" tabindex="-1"></main>
+    <footer id="dfh-site-footer" class="dfh-footer"></footer>
+  </div>
+
+  <!-- Modular Vanilla ES6+ Architecture -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/filters.js"></script>
+  <script src="assets/js/share.js"></script>
+  <script src="assets/js/router.js"></script>
+  <script src="assets/js/comparison.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/articles.js"></script>
+  <script src="assets/js/offers.js"></script>
+  <script src="assets/js/social.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      DFH_APP.init();
+    });
+  </script>
+</body>
+</html>
