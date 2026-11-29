@@ -1,1 +1,503 @@
+[
+  {
+    "id": "article-digital-banking-001",
+    "slug": "how-digital-banking-works-india",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-digital-banking-001",
+    "shareEnabled": true,
+    "featured": true,
+    "trending": true,
+    "title": "How Digital Banking Works in India: Scheduled Banks, Payments Banks, and Video KYC",
+    "subtitle": "A clear structural breakdown of India's digital banking architecture, deposit insurance rules, and how to verify regulated entities.",
+    "category": "Digital Banking",
+    "categorySlug": "digital-banking",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-12",
+    "updatedDate": "2026-11-15",
+    "readingTime": "6 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='90' r='160' fill='%232563EB' opacity='0.25'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Digital Banking Architecture</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>Scheduled Commercial Banks • Payments Banks • Video KYC • DICGC</text></svg>",
+    "keywords": ["digital banking", "video kyc", "dicgc", "payments bank", "scheduled commercial bank"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Digital banking in India has evolved from simple internet banking portals into mobile-first ecosystems powered by Aadhaar e-KYC, Video-based Customer Identification Process (V-CIP), and real-time NPCI payment rails. Understanding the regulatory entity behind an app is the most important step before depositing money."
+      },
+      {
+        "type": "heading",
+        "text": "1. Three Types of Digital Banking Providers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Not every slick mobile banking interface is a full-service bank. Consumers typically interact with three distinct models:"
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Scheduled Commercial Banks & Small Finance Banks (e.g., Kotak 811, IDFC FIRST, AU Small Finance Bank): Licensed to accept unrestricted deposits, issue credit cards, and offer loans.",
+          "Payments Banks (e.g., Airtel Payments Bank): Licensed for everyday transactions and savings up to an RBI-mandated end-of-day balance cap of ₹2,00,000, without direct lending powers.",
+          "Fintech Front-End Apps (Neobanks): Technology platforms that partner with licensed banks to provide a user interface while the underlying deposits remain with the partner bank."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. How Video KYC (V-CIP) Protects Onboarding"
+      },
+      {
+        "type": "paragraph",
+        "text": "Under RBI guidelines, Video KYC allows banks to verify your identity remotely via a live encrypted video call with a bank official. During the session, the official verifies your original PAN card, captures a live photograph with geotagging inside India, and matches details against your Aadhaar XML/DigiLocker record."
+      },
+      {
+        "type": "highlight",
+        "title": "Deposit Insurance Check (DICGC)",
+        "text": "Deposits held in RBI-licensed Scheduled Commercial Banks, Small Finance Banks, and Payments Banks are insured by the Deposit Insurance and Credit Guarantee Corporation (DICGC) up to ₹5,00,000 per depositor per bank (covering both principal and interest)."
+      },
+      {
+        "type": "comparisonTable",
+        "headers": ["Feature", "Scheduled / Small Finance Bank", "Payments Bank", "Fintech Partner App"],
+        "rows": [
+          ["Maximum Deposit Limit", "No regulatory cap", "₹2,00,000 end-of-day cap", "Depends on partner bank"],
+          ["Direct Loan / Credit Card Issuance", "Yes", "No", "Via NBFC / Bank partners"],
+          ["DICGC ₹5 Lakh Insurance", "Yes", "Yes", "Held at partner bank level"]
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Is a digital-only savings account as safe as a branch account?",
+            "answer": "Yes, provided it is opened directly with an RBI-licensed bank. Your customer ID, legal protections, and ₹5 lakh DICGC deposit insurance are identical to a traditional branch account."
+          },
+          {
+            "question": "What happens if I do not complete Video KYC within 12 months of an OTP account?",
+            "answer": "Under RBI rules, limited-KYC accounts opened via Aadhaar OTP have balance and annual credit caps and must be upgraded to Full KYC within one year to avoid account freeze."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "Reserve Bank of India — Master Direction on KYC (V-CIP)", "url": "https://www.rbi.org.in" },
+      { "label": "DICGC — Deposit Insurance Coverage Guide", "url": "https://www.dicgc.org.in" }
+    ],
+    "relatedProductIds": ["product-kotak-811-007", "product-au-savings-005", "product-airtel-payments-008"],
+    "relatedArticleIds": ["article-zero-balance-001", "article-upi-safety-001"]
+  },
+  {
+    "id": "article-upi-safety-001",
+    "slug": "upi-safety-guide-prevent-payment-scams",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-upi-safety-001",
+    "shareEnabled": true,
+    "featured": true,
+    "trending": true,
+    "title": "UPI Safety Handbook: How to Prevent Collect-Request, QR, and Screen-Sharing Scams",
+    "subtitle": "Practical security rules every UPI user should follow to safeguard linked bank accounts.",
+    "category": "Payments & UPI",
+    "categorySlug": "payments-upi",
+    "authorId": "author-payments-analyst-002",
+    "publishedDate": "2026-10-15",
+    "updatedDate": "2026-11-18",
+    "readingTime": "5 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='650' cy='310' r='170' fill='%2310B981' opacity='0.24'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>UPI Safety &amp; Fraud Defense</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>PIN Hygiene • Collect Request Traps • Secondary Account Isolation</text></svg>",
+    "keywords": ["upi safety", "upi scam", "upi pin", "collect request", "fraud prevention"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Unified Payments Interface (UPI) transactions are instantaneous and largely irreversible once authorized. Because NPCI's underlying cryptographic rails are heavily secured, modern payment fraud almost always relies on social engineering—tricking the user into voluntarily entering their UPI PIN."
+      },
+      {
+        "type": "highlight",
+        "title": "The Golden Rule of UPI",
+        "text": "You NEVER need to enter your UPI PIN or scan a QR code to RECEIVE money. Entering a UPI PIN only authorizes money leaving your bank account."
+      },
+      {
+        "type": "heading",
+        "text": "Common UPI Fraud Patterns to Recognize"
+      },
+      {
+        "type": "numberedList",
+        "items": [
+          "Fake Buyer Collect Requests: Fraudsters on classified marketplaces send a 'Collect' payment link claiming you must enter your PIN to receive an advance.",
+          "Screen-Sharing Support Calls: Scammers posing as customer support ask users to install remote-access apps to capture OTPs and UPI screens.",
+          "Tampered Merchant QR Stickers: Unverified stickers pasted over genuine merchant QR codes at unmonitored counters. Always verify the receiver's registered banking name on screen before entering your PIN.",
+          "Urgent Refund Links: Phishing SMS messages claiming a failed electricity bill or tax refund require clicking an external APK link."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Four Defensive Habits for Everyday Users"
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Use a Ring-Fenced Secondary Account: Link a dedicated zero-balance account holding ₹5,000–₹15,000 for daily street QR payments instead of your primary salary/savings account.",
+          "Enable UPI Lite for Small Spends: Keep small amounts in UPI Lite for rapid coffee or transit payments without exposing your main bank PIN in public.",
+          "Review UPI AutoPay Mandates Monthly: Cancel unused subscription mandates inside your UPI app's AutoPay section.",
+          "Report Immediately via 1930: In India, report unauthorized digital transactions immediately on the National Cyber Crime Helpline (1930) or cybercrime.gov.in."
+        ]
+      },
+      {
+        "type": "notice",
+        "text": "Never share your UPI PIN, card CVV, bank password, or SMS OTP with anyone—including callers claiming to be bank executives or police officials."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Can someone steal money just by knowing my UPI ID (VPA)?",
+            "answer": "No. Sharing your UPI ID only allows others to send money to you or send a payment request. Without your device, SIM authentication, and secret UPI PIN, funds cannot be debited."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "NPCI — UPI Safety & Security Guidelines", "url": "https://www.npci.org.in" },
+      { "label": "RBI — Be(A)ware Booklet on Modus Operandi of Financial Frauds", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-paytm-upi-001", "product-phonepe-upi-002", "product-gpay-upi-003", "product-airtel-payments-008"],
+    "relatedArticleIds": ["article-digital-banking-001", "article-zero-balance-001"]
+  },
+  {
+    "id": "article-zero-balance-001",
+    "slug": "zero-balance-savings-accounts-complete-guide",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-zero-balance-001",
+    "shareEnabled": true,
+    "featured": false,
+    "trending": true,
+    "title": "Zero-Balance Savings Accounts Explained: True Zero-AMB vs Hidden Conditions",
+    "subtitle": "How to distinguish genuine zero-minimum-balance accounts from tiered accounts that quietly require initial funding or debit card fees.",
+    "category": "Digital Banking",
+    "categorySlug": "digital-banking",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-18",
+    "updatedDate": "2026-11-12",
+    "readingTime": "5 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='100' r='150' fill='%2310B981' opacity='0.24'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Zero-Balance Accounts Guide</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>BSBDA vs Digital Zero-AMB • Virtual vs Physical Card Fees</text></svg>",
+    "keywords": ["zero balance account", "amb", "bsbda", "kotak 811", "debit card fee"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Traditional urban savings accounts often require maintaining an Average Monthly Balance (AMB) between ₹5,000 and ₹25,000, penalizing shortfalls with monthly non-maintenance fees. Digital zero-balance accounts remove this requirement—but consumers should still read the fine print."
+      },
+      {
+        "type": "heading",
+        "text": "BSBDA vs Commercial Digital Zero-Balance Accounts"
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Basic Savings Bank Deposit Account (BSBDA): An RBI-mandated financial inclusion account with zero minimum balance, but capped at four free withdrawals per month and restrictions on holding another savings account in the same bank.",
+          "Commercial Digital Zero-Balance Accounts (e.g., Kotak 811 Digital): Full-featured digital accounts with zero AMB requirement and unlimited digital UPI/NEFT transfers, though physical debit cards and branch cash transactions may carry per-use charges."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Four Fine-Print Items to Check Before Opening"
+      },
+      {
+        "type": "numberedList",
+        "items": [
+          "Physical vs Virtual Debit Card Fee: Many zero-balance accounts provide a free virtual debit card while charging ₹199–₹299 + GST annually if you opt for a physical plastic card.",
+          "Initial Funding Requirement: Some accounts advertise zero ongoing balance but ask for an initial deposit (e.g., ₹1,000 or ₹5,000) during Video KYC which can later be spent freely.",
+          "Branch Cash Deposit Limits: Digital-first accounts frequently allow 1–2 free branch cash deposits per month before charging a per-transaction fee.",
+          "Inactivity Rules: Under RBI guidelines, banks cannot charge penal fees for non-operation of inoperative accounts, though keeping at least one small transaction every 12 months prevents dormancy."
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Can a bank charge a non-maintenance penalty if my balance drops to zero?",
+            "answer": "Not on a true zero-AMB account variant. Always confirm the exact variant name in your welcome kit or Most Important Terms & Conditions (MITC)."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "RBI — Basic Savings Bank Deposit Account (BSBDA) Guidelines", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-kotak-811-007", "product-airtel-payments-008"],
+    "relatedArticleIds": ["article-digital-banking-001", "article-understanding-fees-001"]
+  },
+  {
+    "id": "article-credit-card-basics-001",
+    "slug": "credit-card-basics-billing-cycle-apr-rewards",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-credit-card-basics-001",
+    "shareEnabled": true,
+    "featured": true,
+    "trending": false,
+    "title": "Credit Card Basics: Billing Cycles, Grace Periods, and Why Minimum Due Is a Trap",
+    "subtitle": "Master statement dates, interest-free periods, and responsible credit card utilization without paying revolving interest.",
+    "category": "Credit & Credit Score",
+    "categorySlug": "credit-cards",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-20",
+    "updatedDate": "2026-11-10",
+    "readingTime": "6 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='650' cy='90' r='160' fill='%232563EB' opacity='0.28'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Credit Card Mechanics 101</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>Statement Date vs Due Date • Interest-Free Grace Period • MITC</text></svg>",
+    "keywords": ["credit card basics", "billing cycle", "minimum amount due", "grace period", "apr"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Used properly, a credit card provides an interest-free short-term payment window, purchase protection, and reward value. Used poorly, annualized interest rates of 36% to 45% plus GST can rapidly compound debt."
+      },
+      {
+        "type": "heading",
+        "text": "How the Interest-Free Period Actually Works"
+      },
+      {
+        "type": "paragraph",
+        "text": "A credit card billing cycle is typically 30 days, followed by a 15-to-20-day payment window before the Payment Due Date. Purchases made on Day 1 of a cycle enjoy up to 45–50 days of interest-free credit—ONLY if you paid the previous statement's Total Amount Due in full."
+      },
+      {
+        "type": "highlight",
+        "title": "Why Paying Only 'Minimum Amount Due' Eliminates Your Grace Period",
+        "text": "If you pay only the Minimum Amount Due (usually 5% of the bill), you avoid a late fee, but you immediately lose the interest-free grace period on ALL new purchases—meaning interest accrues from Day 1 on every swipe until the entire balance is cleared."
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Always pay the Total Amount Due before the due date via AutoPay or UPI.",
+          "Avoid ATM cash withdrawals on credit cards: cash advances incur an immediate transaction fee plus daily interest from the moment of withdrawal with zero grace period.",
+          "Check Forex Markup Fees: Standard domestic cards charge 3.5% + GST on international currency transactions unless designed as low-forex cards."
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "What is a secured (FD-backed) credit card?",
+            "answer": "A credit card issued against a lien-marked Fixed Deposit. It requires no prior credit history and reports monthly repayments to credit bureaus just like a regular credit card."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "RBI — Master Direction on Credit Card and Debit Card Issuance", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-onecard-credit-009"],
+    "relatedArticleIds": ["article-credit-score-001", "article-understanding-fees-001"]
+  },
+  {
+    "id": "article-credit-score-001",
+    "slug": "credit-score-education-how-cibil-works",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-credit-score-001",
+    "shareEnabled": true,
+    "featured": false,
+    "trending": true,
+    "title": "Credit Score Education: The 5 Factors That Shape Your CIBIL & Experian Score",
+    "subtitle": "An evidence-based guide to building, monitoring, and protecting a strong 750+ credit profile in India.",
+    "category": "Credit & Credit Score",
+    "categorySlug": "credit-cards",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-22",
+    "updatedDate": "2026-11-14",
+    "readingTime": "5 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='290' r='160' fill='%2310B981' opacity='0.24'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Credit Score Fundamentals</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>Payment History • Credit Utilization • Credit Age • Hard Inquiries</text></svg>",
+    "keywords": ["credit score", "cibil", "credit utilization", "hard inquiry", "credit report"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "In India, four RBI-licensed Credit Information Companies—TransUnion CIBIL, Experian, Equifax, and CRIF High Mark—compile your repayment history into a three-digit score ranging from 300 to 900. Lenders use this score alongside income stability to price loans and approve credit cards."
+      },
+      {
+        "type": "comparisonTable",
+        "headers": ["Factor", "Approximate Impact", "Healthy Habit"],
+        "rows": [
+          ["Repayment History", "High (~35%)", "100% on-time EMI and credit card full payments"],
+          ["Credit Utilization Ratio", "High (~30%)", "Keep monthly card usage below 30% of total sanctioned limit"],
+          ["Length of Credit History", "Medium (~15%)", "Retain your oldest zero-fee credit card active"],
+          ["Credit Mix", "Low–Medium (~10%)", "Balanced track record across secured and unsecured credit"],
+          ["New Hard Inquiries", "Low (~10%)", "Space out credit applications; avoid multiple simultaneous submissions"]
+        ]
+      },
+      {
+        "type": "highlight",
+        "title": "Soft Check vs Hard Inquiry",
+        "text": "Checking your own credit score directly on bureau portals or authorized apps is a 'Soft Inquiry' and has ZERO negative impact on your score. Submitting a formal loan or credit card application triggers a lender 'Hard Inquiry'."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Can I check my official credit report for free?",
+            "answer": "Yes. Under RBI regulations, every Indian credit bureau must provide one free full credit report and score per calendar year upon request."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "RBI — Credit Information Companies Regulations", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-onecard-credit-009", "product-navi-credit-004"],
+    "relatedArticleIds": ["article-credit-card-basics-001", "article-understanding-fees-001"]
+  },
+  {
+    "id": "article-digital-savings-001",
+    "slug": "smart-digital-savings-emergency-fund-strategy",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-digital-savings-001",
+    "shareEnabled": true,
+    "featured": false,
+    "trending": false,
+    "title": "Smart Digital Savings: Structuring Emergency Liquidity and Monthly Interest Accounts",
+    "subtitle": "How to evaluate tiered savings interest slabs, auto-sweep fixed deposits, and emergency fund buckets.",
+    "category": "Savings & Wealth",
+    "categorySlug": "smart-savings",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-25",
+    "updatedDate": "2026-11-11",
+    "readingTime": "5 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='90' r='150' fill='%2310B981' opacity='0.24'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Smart Digital Savings Strategy</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>Tiered Interest Slabs • Auto-Sweep FDs • 6-Month Emergency Buffer</text></svg>",
+    "keywords": ["smart savings", "monthly interest", "auto sweep", "emergency fund", "tiered slab"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Keeping emergency savings idle in low-yield accounts erodes purchasing power after inflation and taxes, while locking emergency money in illiquid instruments creates risk during urgent medical or career events. Modern digital banking tools offer middle-ground liquidity structures."
+      },
+      {
+        "type": "heading",
+        "text": "Understanding Progressive (Tiered) Interest Slabs"
+      },
+      {
+        "type": "paragraph",
+        "text": "When a bank advertises 'up to 7% interest on savings', that headline rate almost always applies progressively—meaning only the incremental balance above a specific slab (for example, above ₹5 lakh or ₹10 lakh) earns the top rate, while the first ₹1 lakh earns the base slab rate."
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Monthly vs Quarterly Payouts: Banks like AU Small Finance Bank and IDFC FIRST Bank credit savings interest monthly rather than quarterly, slightly improving effective annual yield.",
+          "Auto-Sweep Fixed Deposits: Automatically transfers surplus savings above a threshold into linked Fixed Deposits while preserving instant ATM/UPI sweep-in liquidity.",
+          "Three-Bucket Liquidity Split: Keep 1 month of expenses in your daily UPI account, 2 months in a monthly-interest digital savings account, and 3 months in callable digital Fixed Deposits."
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Is savings account interest taxable in India?",
+            "answer": "Yes. Interest earned on savings accounts is taxed at your applicable income tax slab, subject to eligible deductions under Section 80TTA (up to ₹10,000 for non-senior individuals under the old tax regime)."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "RBI — Interest Rate on Deposits Directions", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-au-savings-005", "product-idfc-savings-006", "product-kotak-811-007"],
+    "relatedArticleIds": ["article-digital-banking-001", "article-digital-gold-risks-001"]
+  },
+  {
+    "id": "article-digital-gold-risks-001",
+    "slug": "digital-gold-risks-gst-spread-regulation",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-digital-gold-risks-001",
+    "shareEnabled": true,
+    "featured": false,
+    "trending": false,
+    "title": "Digital Gold Risks & Costs: 3% GST, Buy-Sell Spreads, and Regulatory Differences",
+    "subtitle": "An objective look at how app-based Digital Gold compares against SEBI-regulated Gold ETFs and Gold Mutual Funds.",
+    "category": "Savings & Wealth",
+    "categorySlug": "smart-savings",
+    "authorId": "author-editorial-desk-001",
+    "publishedDate": "2026-10-28",
+    "updatedDate": "2026-11-16",
+    "readingTime": "6 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='100' r='150' fill='%23F59E0B' opacity='0.24'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Digital Gold: Costs &amp; Risks</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>3% GST Hurdle • Buy-Sell Spread • SEBI Regulation Comparison</text></svg>",
+    "keywords": ["digital gold risks", "gold etf", "gst on digital gold", "buy sell spread", "sebi"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Buying ₹100 of 24K Digital Gold on a payment app is frictionless, which has made it popular among first-time savers. However, investors should examine three structural realities before treating Digital Gold as a long-term portfolio allocation."
+      },
+      {
+        "type": "numberedList",
+        "items": [
+          "Immediate ~6% Cost Hurdle: Every purchase attracts 3% GST, plus an embedded 2% to 3.5% dealer buy-sell spread. If you buy ₹10,000 of Digital Gold and sell it five minutes later at the exact same spot gold price, you will typically receive around ₹9,400.",
+          "Regulatory Oversight Gap: Unlike Gold ETFs and Gold Mutual Funds (regulated by SEBI) or bank deposits (regulated by RBI), retail Digital Gold products operate outside direct SEBI/RBI product regulation.",
+          "Maximum Storage Tenure Caps: Most bullion vault partners restrict free vaulting to 5 years, after which you must either sell your holdings or pay minting and delivery charges to receive physical coins."
+        ]
+      },
+      {
+        "type": "comparisonTable",
+        "headers": ["Attribute", "App-Based Digital Gold", "SEBI-Regulated Gold ETF / Mutual Fund"],
+        "rows": [
+          ["Regulator", "Not directly regulated by SEBI/RBI", "Regulated by SEBI"],
+          ["Upfront GST", "3% GST on purchase", "No direct retail 3% GST on ETF units"],
+          ["Buy-Sell Spread", "~2% – 3.5% dealer spread", "Tight exchange bid-ask + low expense ratio (~0.3–0.8%)"],
+          ["Holding Period Limit", "Typically capped at 5 years", "No forced expiry"]
+        ]
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "When does Digital Gold make practical sense?",
+            "answer": "Primarily for disciplined micro-accumulation when you specifically intend to redeem physical minted coins for gifting or personal use within a 1-to-3-year window."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "SEBI — Investor Education on Exchange Traded Funds", "url": "https://www.sebi.gov.in" }
+    ],
+    "relatedProductIds": ["product-digital-gold-010", "product-au-savings-005"],
+    "relatedArticleIds": ["article-digital-savings-001", "article-understanding-fees-001"]
+  },
+  {
+    "id": "article-understanding-fees-001",
+    "slug": "understanding-financial-fees-apr-amb-forex-gst",
+    "contentType": "article",
+    "canonicalPath": "#/article/article-understanding-fees-001",
+    "shareEnabled": true,
+    "featured": false,
+    "trending": false,
+    "title": "Understanding Financial Fees: How to Read a Bank Schedule of Charges and Loan KFS",
+    "subtitle": "Decode APR, reducing vs flat interest rates, AMB penalties, forex markups, and GST on banking services.",
+    "category": "Savings & Wealth",
+    "categorySlug": "smart-savings",
+    "authorId": "author-payments-analyst-002",
+    "publishedDate": "2026-11-02",
+    "updatedDate": "2026-11-20",
+    "readingTime": "6 min read",
+    "coverImage": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='420' viewBox='0 0 800 420'><rect width='800' height='420' fill='%23102A43'/><circle cx='660' cy='290' r='160' fill='%232563EB' opacity='0.28'/><text x='56' y='185' font-family='sans-serif' font-size='32' font-weight='bold' fill='white'>Decoding Financial Fees</text><text x='56' y='230' font-family='sans-serif' font-size='18' fill='%2394A3B8'>APR vs Flat Rate • Key Fact Statement (KFS) • Forex &amp; GST</text></svg>",
+    "keywords": ["financial fees", "apr", "key fact statement", "kfs", "forex markup", "gst"],
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "Headline 'zero-fee' marketing rarely tells the full story. Every regulated financial product in India publishes a Schedule of Charges, Most Important Terms & Conditions (MITC), or Key Fact Statement (KFS). Knowing five core terms prevents unexpected deductions."
+      },
+      {
+        "type": "bulletList",
+        "items": [
+          "Annual Percentage Rate (APR): The true annualized cost of a loan or credit line, combining the interest rate, processing fee, and mandatory charges into a single comparable percentage. Under RBI rules, lenders must show the APR inside the Key Fact Statement before you sign.",
+          "Reducing Balance vs Flat Interest Rate: A '10% flat rate' on a 3-year loan charges interest on the full original principal throughout the tenure—roughly equivalent to an 18%–19% reducing-balance rate.",
+          "Dynamic Currency Conversion (DCC) Trap: When paying abroad or on international websites in INR instead of local currency, merchants often embed an extra 3%–5% conversion markup on top of your bank's forex fee.",
+          "18% GST on Financial Services: Banking fees—including credit card annual fees, late payment charges, processing fees, and forex markups—attract 18% Goods and Services Tax."
+        ]
+      },
+      {
+        "type": "highlight",
+        "title": "Pre-Application Checklist",
+        "text": "Before clicking 'Accept' on any digital credit line or bank account, download the PDF Key Fact Statement (KFS) or Schedule of Charges and verify: (1) Annual/Maintenance Fee, (2) Foreclosure/Prepayment Penalty, and (3) Late Payment Slab."
+      },
+      {
+        "type": "faq",
+        "items": [
+          {
+            "question": "Can banks charge foreclosure penalties on floating-rate individual loans?",
+            "answer": "No. Under RBI guidelines, banks and NBFCs cannot levy foreclosure or prepayment charges on floating-rate term loans sanctioned to individual borrowers for non-business purposes."
+          }
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "RBI — Key Fact Statement (KFS) Mandate for Retail & MSME Loans", "url": "https://www.rbi.org.in" }
+    ],
+    "relatedProductIds": ["product-navi-credit-004", "product-onecard-credit-009", "product-idfc-savings-006"],
+    "relatedArticleIds": ["article-credit-card-basics-001", "article-zero-balance-001"]
+  }
+]
 
