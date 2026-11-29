@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://digitalfinancehub.example.com/sitemap.xml
 
