@@ -1,1 +1,39 @@
+[
+  {
+    "id": "offer-digital-savings-001",
+    "slug": "zero-balance-checklist-guide-offer",
+    "contentType": "offer",
+    "canonicalPath": "#/offer/offer-digital-savings-001",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "category": "Smart Savings",
+    "title": "Featured Guide: 2026 Zero-Balance & Digital Savings Comparison Checklist",
+    "description": "Compare Video KYC requirements, DICGC ₹5 lakh deposit coverage, and hidden debit card charges before opening a digital savings account on any official bank portal.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='300' viewBox='0 0 640 300'><rect width='640' height='300' fill='%23102A43'/><circle cx='560' cy='50' r='110' fill='%2310B981' opacity='0.25'/><text x='40' y='110' font-family='sans-serif' font-size='26' font-weight='bold' fill='white'>Transparent Banking Spotlight</text><text x='40' y='150' font-family='sans-serif' font-size='16' fill='%23CBD5E1'>Compare Zero-Balance Accounts &amp; Fee Schedules Side-by-Side</text><rect x='40' y='185' width='190' height='36' rx='8' fill='%2310B981'/><text x='135' y='208' font-family='sans-serif' font-size='13' font-weight='bold' fill='white' text-anchor='middle'>EDUCATIONAL SPOTLIGHT</text></svg>",
+    "ctaLabel": "Explore Zero-Balance Accounts",
+    "link": "#/explore?category=zero-balance-accounts",
+    "startDate": "2026-01-01",
+    "endDate": "2027-12-31",
+    "disclosure": "Informational spotlight. Digital Finance Hub does not guarantee promotional cashback or bank-specific approval."
+  },
+  {
+    "id": "offer-upi-safety-002",
+    "slug": "upi-fraud-prevention-toolkit",
+    "contentType": "offer",
+    "canonicalPath": "#/offer/offer-upi-safety-002",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "category": "Instant UPI",
+    "title": "UPI Safety & Scam Defense Essential Checklist",
+    "description": "Learn the golden rule of UPI PIN authorization, how collect-request scams operate, and how to ring-fence daily UPI spends using a dedicated secondary account.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='300' viewBox='0 0 640 300'><rect width='640' height='300' fill='%23102A43'/><circle cx='540' cy='240' r='120' fill='%232563EB' opacity='0.3'/><text x='40' y='110' font-family='sans-serif' font-size='26' font-weight='bold' fill='white'>UPI Safety &amp; Fraud Hygiene</text><text x='40' y='150' font-family='sans-serif' font-size='16' fill='%23CBD5E1'>Protect Your Bank Account From Phishing &amp; Collect Scams</text></svg>",
+    "ctaLabel": "Read UPI Safety Guide",
+    "link": "#/article/article-upi-safety-001",
+    "startDate": "2026-01-01",
+    "endDate": "2027-12-31",
+    "disclosure": "Educational safety resource compiled from RBI and NPCI consumer awareness advisories."
+  }
+]
 
