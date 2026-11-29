@@ -1,1 +1,615 @@
+[
+  {
+    "id": "product-paytm-upi-001",
+    "slug": "paytm-upi-payments",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-paytm-upi-001",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "name": "Paytm UPI & QR Payments",
+    "provider": "One97 Communications (Paytm)",
+    "category": "Instant UPI",
+    "categorySlug": "instant-upi",
+    "tagline": "Instant bank-to-bank UPI transfers, QR merchant payments, and utility bill management.",
+    "summary": "A widely used digital payments application enabling instant Unified Payments Interface (UPI) transfers, UPI Lite small-value offline-capable wallet payments, and automated recurring bill payments.",
+    "illustrativeNote": "Illustrative product overview for informational comparison. Verify current UPI transaction limits and bank partner terms on the official Paytm portal.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='520' cy='80' r='120' fill='%232563EB' opacity='0.25'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%232563EB'/><text x='84' y='108' font-family='sans-serif' font-size='28' font-weight='bold' fill='white' text-anchor='middle'>UPI</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>Paytm UPI &amp; Payments</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Instant Bank-to-Bank Transfers • UPI Lite</text></svg>",
+    "officialUrl": "https://paytm.com",
+    "affiliateParams": {},
+    "keywords": ["upi", "qr code", "paytm", "instant transfer", "bill pay", "upi lite"],
+    "benefits": [
+      "Zero transaction fee for standard peer-to-peer and merchant UPI transfers",
+      "Support for UPI Lite for rapid small-value PIN-less transactions",
+      "RuPay Credit Card linking on UPI for eligible cardholders",
+      "Consolidated electricity, mobile, DTH, and FASTag bill reminders"
+    ],
+    "features": [
+      "Multi-bank account linking via NPCI UPI rails",
+      "Dynamic and static QR code scanning",
+      "UPI AutoPay mandate management",
+      "In-app spending categorization and statement export"
+    ],
+    "eligibility": [
+      "Indian resident with an active savings or current bank account",
+      "Mobile number linked to the respective bank account",
+      "Valid debit card or Aadhaar-based OTP verification for initial UPI PIN setup"
+    ],
+    "feesAndCharges": [
+      { "item": "P2P & Merchant UPI Transfers", "detail": "₹0 (Standard NPCI consumer UPI guidelines)" },
+      { "item": "Wallet / Third-Party Top-ups", "detail": "Subject to provider-specific convenience charges where applicable" },
+      { "item": "Account Maintenance", "detail": "No platform subscription fee for standard consumer UPI" }
+    ],
+    "pros": [
+      "Broad merchant QR acceptance across India",
+      "Supports RuPay Credit Card on UPI and UPI Lite",
+      "Granular AutoPay mandate pause and cancellation controls"
+    ],
+    "considerations": [
+      "Daily transaction limits follow NPCI and issuing bank caps (typically ₹1,00,000/day)",
+      "Requires active SIM verification on the registered device"
+    ],
+    "termsSummary": "Subject to NPCI UPI operating guidelines, RBI digital payment norms, and Paytm's user terms of service.",
+    "comparisonSpecs": {
+      "accountType": "UPI Payment Interface",
+      "minBalance": "₹0 (Linked Bank Dependent)",
+      "annualFee": "₹0",
+      "keyHighlight": "UPI Lite & RuPay Credit on UPI",
+      "onboarding": "100% Mobile App + SIM Verification"
+    },
+    "relatedProductIds": ["product-phonepe-upi-002", "product-gpay-upi-003", "product-kotak-811-007"],
+    "relatedArticleIds": ["article-upi-safety-001", "article-digital-banking-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-phonepe-upi-002",
+    "slug": "phonepe-upi-payments",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-phonepe-upi-002",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "name": "PhonePe Digital Payments & UPI",
+    "provider": "PhonePe Private Limited",
+    "category": "Instant UPI",
+    "categorySlug": "instant-upi",
+    "tagline": "High-reliability UPI payments, international UPI acceptance, and recurring utility autopay.",
+    "summary": "A comprehensive UPI payment application supporting multi-bank linking, UPI International at supported merchant terminals abroad, UPI Lite, and structured bill payments.",
+    "illustrativeNote": "Illustrative product summary. Verify supported international corridors and bank limits directly on PhonePe's official website.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='530' cy='280' r='130' fill='%2310B981' opacity='0.2'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%2310B981'/><text x='84' y='108' font-family='sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'>PAY</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>PhonePe UPI Ecosystem</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Multi-Bank UPI • UPI International • AutoPay</text></svg>",
+    "officialUrl": "https://www.phonepe.com",
+    "affiliateParams": {},
+    "keywords": ["phonepe", "upi", "upi international", "autopay", "qr payments"],
+    "benefits": [
+      "Seamless switching between multiple linked Indian bank accounts",
+      "UPI International support in select partner countries",
+      "Dedicated UPI Number / custom VPA alias management",
+      "Instant bank balance checks and transaction history filtering"
+    ],
+    "features": [
+      "Biometric and app-lock security layer",
+      "UPI Lite on-device wallet for transactions under ₹500",
+      "Split-expense tracking among contacts",
+      "BBPS-integrated utility and insurance premium payments"
+    ],
+    "eligibility": [
+      "Indian bank account enabled for UPI services",
+      "Registered mobile number active in the primary SIM slot",
+      "iOS or Android smartphone with device lock enabled"
+    ],
+    "feesAndCharges": [
+      { "item": "Standard Bank-to-Bank UPI", "detail": "₹0 consumer fee" },
+      { "item": "UPI International", "detail": "Foreign currency conversion rates set by issuing bank" },
+      { "item": "Utility & Recharge Convenience Fee", "detail": "May apply on specific bill categories; displayed prior to authorization" }
+    ],
+    "pros": [
+      "Clean VPA alias and multi-bank management",
+      "Supports UPI International for eligible banks",
+      "Strong biometric app security defaults"
+    ],
+    "considerations": [
+      "Convenience fees may apply on certain mobile recharge transactions",
+      "International UPI depends on specific issuing bank participation"
+    ],
+    "termsSummary": "Governed by NPCI UPI rules and PhonePe terms of use.",
+    "comparisonSpecs": {
+      "accountType": "UPI Payment Application",
+      "minBalance": "₹0 (Linked Bank Dependent)",
+      "annualFee": "₹0",
+      "keyHighlight": "UPI International & Multi-VPA",
+      "onboarding": "Mobile App + Bank SMS Verification"
+    },
+    "relatedProductIds": ["product-paytm-upi-001", "product-gpay-upi-003"],
+    "relatedArticleIds": ["article-upi-safety-001", "article-understanding-fees-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-gpay-upi-003",
+    "slug": "google-pay-india-upi",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-gpay-upi-003",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "name": "Google Pay (GPay) India",
+    "provider": "Google India Digital Services",
+    "category": "Instant UPI",
+    "categorySlug": "instant-upi",
+    "tagline": "Streamlined UPI transfers, Tap-to-Pay card tokenization, and conversational payment history.",
+    "summary": "A minimalist digital payment platform built on NPCI's UPI infrastructure with NFC Tap-to-Pay support for eligible cards and multi-layered fraud alerts.",
+    "illustrativeNote": "Illustrative product summary. Verify NFC Tap-to-Pay card compatibility on the official Google Pay India help portal.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='500' cy='100' r='110' fill='%232563EB' opacity='0.3'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%232563EB'/><text x='84' y='108' font-family='sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'>GP</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>Google Pay India</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>UPI Transfers • NFC Card Tokenization</text></svg>",
+    "officialUrl": "https://pay.google.com/intl/en_in/about/",
+    "affiliateParams": {},
+    "keywords": ["google pay", "gpay", "tap to pay", "nfc", "upi"],
+    "benefits": [
+      "Clean, clutter-free conversational payment history per contact or merchant",
+      "NFC Tap-to-Pay support for tokenized Visa and Mastercard cards on Android",
+      "Real-time suspicious request warnings for collect-request scams",
+      "RuPay credit card linking on UPI"
+    ],
+    "features": [
+      "Multi-VPA support across partner sponsor banks",
+      "Group bill splitting with automated reminders",
+      "UPI Circle delegated payment controls for family members",
+      "Google Account security integration"
+    ],
+    "eligibility": [
+      "Active Indian bank account with mobile number registered",
+      "Google Account and compatible Android or iOS device",
+      "Valid debit card or Aadhaar OTP for UPI PIN creation"
+    ],
+    "feesAndCharges": [
+      { "item": "UPI Transfers", "detail": "₹0" },
+      { "item": "NFC Tap-to-Pay", "detail": "₹0 consumer fee (standard card network rules apply)" }
+    ],
+    "pros": [
+      "Minimalist interface with clear payment receipts",
+      "Built-in scam warnings on incoming collect requests",
+      "Supports NFC card tokenization on compatible Android phones"
+    ],
+    "considerations": [
+      "NFC Tap-to-Pay is restricted to compatible Android hardware and supported banks",
+      "Does not store funds in a standalone wallet (except UPI Lite)"
+    ],
+    "termsSummary": "Subject to Google Pay India Terms of Service and NPCI guidelines.",
+    "comparisonSpecs": {
+      "accountType": "UPI & Tokenized Card App",
+      "minBalance": "₹0 (Bank Account Linked)",
+      "annualFee": "₹0",
+      "keyHighlight": "NFC Tap-to-Pay & Scam Alerts",
+      "onboarding": "Google Account + Bank SMS Verification"
+    },
+    "relatedProductIds": ["product-paytm-upi-001", "product-phonepe-upi-002"],
+    "relatedArticleIds": ["article-upi-safety-001", "article-digital-banking-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-kotak-811-007",
+    "slug": "kotak-811-digital-savings",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-kotak-811-007",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "name": "Kotak 811 Digital Zero-Balance Account",
+    "provider": "Kotak Mahindra Bank",
+    "category": "Zero-Balance Accounts",
+    "categorySlug": "zero-balance-accounts",
+    "tagline": "Full-KYC digital savings account with zero minimum balance requirement and instant virtual debit card.",
+    "summary": "A digital-first savings account designed for paperless video-KYC onboarding, offering zero non-maintenance penalties on eligible 811 variants, UPI integration, and an instant virtual debit card.",
+    "illustrativeNote": "Illustrative product profile. Interest rates, debit card annual fees, and variant terms change periodically; verify current schedule of charges on Kotak Mahindra Bank's official website.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='540' cy='70' r='120' fill='%2310B981' opacity='0.22'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%2310B981'/><text x='84' y='108' font-family='sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'>811</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>Kotak 811 Zero-Balance</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Video KYC • Virtual Debit Card • Zero AMB</text></svg>",
+    "officialUrl": "https://www.kotak.com/en/personal-banking/accounts/savings-account/811-zero-balance-digital-savings-account.html",
+    "affiliateParams": {},
+    "keywords": ["kotak 811", "zero balance", "savings account", "video kyc", "virtual debit card"],
+    "benefits": [
+      "Zero Average Monthly Balance (AMB) requirement on standard 811 digital variant",
+      "Instant virtual debit card generated upon account activation for online spends",
+      "Full-service mobile banking with NEFT, RTGS, IMPS, and native UPI",
+      "ActivMoney auto-sweep facility option for higher term-deposit yields"
+    ],
+    "features": [
+      "100% digital onboarding via Video KYC",
+      "In-app card controls (international usage, online limits, contactless toggle)",
+      "Integrated fixed deposit and recurring deposit booking",
+      "24/7 digital customer service inside mobile banking app"
+    ],
+    "eligibility": [
+      "Resident Indian individual aged 18 years or older",
+      "Valid original PAN card and Aadhaar number with linked mobile number for Video KYC",
+      "Location within India during Video KYC verification"
+    ],
+    "feesAndCharges": [
+      { "item": "Minimum Balance Requirement", "detail": "₹0 (on Kotak 811 Zero-Balance variant)" },
+      { "item": "Virtual Debit Card", "detail": "Typically ₹0; physical debit card carries an annual fee per bank schedule" },
+      { "item": "Online NEFT / RTGS / UPI", "detail": "₹0 via digital channels" }
+    ],
+    "pros": [
+      "True zero-balance variant without non-maintenance fees",
+      "Immediate virtual debit card availability",
+      "Full scheduled commercial bank ecosystem"
+    ],
+    "considerations": [
+      "Limited-KYC accounts have RBI-mandated balance and annual credit caps until Video KYC is completed",
+      "Physical debit card and cheque book requests may incur separate charges"
+    ],
+    "termsSummary": "Regulated by RBI banking norms; subject to Kotak Mahindra Bank's latest General Schedule of Features & Charges.",
+    "comparisonSpecs": {
+      "accountType": "Full-Service Digital Savings Account",
+      "minBalance": "₹0",
+      "annualFee": "₹0 (Virtual Card) / Physical Card Optional",
+      "keyHighlight": "Video KYC + Instant Virtual Card",
+      "onboarding": "100% Digital Video KYC"
+    },
+    "relatedProductIds": ["product-airtel-payments-008", "product-au-savings-005", "product-idfc-savings-006"],
+    "relatedArticleIds": ["article-zero-balance-001", "article-digital-banking-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-airtel-payments-008",
+    "slug": "airtel-payments-bank-account",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-airtel-payments-008",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "name": "Airtel Payments Bank Digital Account",
+    "provider": "Airtel Payments Bank Limited",
+    "category": "Zero-Balance Accounts",
+    "categorySlug": "zero-balance-accounts",
+    "tagline": "Zero-minimum-balance payments bank account tailored for everyday digital transactions and safe second-account budgeting.",
+    "summary": "An RBI-licensed payments bank account offering zero minimum balance requirements, instant onboarding via the Airtel Thanks app, and a dedicated compartment for daily UPI spending.",
+    "illustrativeNote": "Illustrative overview. Payments banks are subject to RBI maximum end-of-day balance limits (currently ₹2,00,000 per individual customer). Verify latest rates on Airtel Payments Bank's official site.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='510' cy='260' r='125' fill='%232563EB' opacity='0.25'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%232563EB'/><text x='84' y='108' font-family='sans-serif' font-size='24' font-weight='bold' fill='white' text-anchor='middle'>APB</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>Airtel Payments Bank</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Zero Minimum Balance • Safe Secondary UPI Account</text></svg>",
+    "officialUrl": "https://www.airtel.in/bank/",
+    "affiliateParams": {},
+    "keywords": ["airtel payments bank", "zero balance", "payments bank", "safe second account", "virtual card"],
+    "benefits": [
+      "Zero minimum balance requirement with no non-maintenance charges",
+      "Ideal as a ring-fenced secondary account for daily UPI transactions",
+      "Virtual debit card for online e-commerce and subscription payments",
+      "Extensive assisted banking points across India for cash deposits/withdrawals"
+    ],
+    "features": [
+      "Integrated into Airtel Thanks mobile app",
+      "Airtel Safe Pay two-factor validation alerts for outgoing transfers",
+      "Direct Benefit Transfer (DBT) enrollment support",
+      "Instant digital account opening via Video KYC"
+    ],
+    "eligibility": [
+      "Indian resident aged 18 years or above (works across any telecom operator)",
+      "Valid Aadhaar and PAN for digital KYC verification"
+    ],
+    "feesAndCharges": [
+      { "item": "Minimum Balance", "detail": "₹0" },
+      { "item": "Annual Account Maintenance", "detail": "Check variant schedule (Rewards123 vs standard digital account)" },
+      { "item": "Cash Withdrawal at Banking Points", "detail": "Nominal percentage fee per bank tariff" }
+    ],
+    "pros": [
+      "Zero minimum balance and rapid setup",
+      "Effective ring-fenced wallet/account to isolate primary savings from daily UPI scans",
+      "Works with any mobile network operator"
+    ],
+    "considerations": [
+      "RBI caps end-of-day balance in Payments Banks at ₹2,00,000",
+      "Payments banks cannot directly issue credit cards or loans"
+    ],
+    "termsSummary": "Operates under RBI Payments Bank licensing guidelines and Airtel Payments Bank terms.",
+    "comparisonSpecs": {
+      "accountType": "RBI-Licensed Payments Bank",
+      "minBalance": "₹0",
+      "annualFee": "₹0 (Standard Digital Variant)",
+      "keyHighlight": "Ring-Fenced Daily UPI Account",
+      "onboarding": "Digital Video KYC"
+    },
+    "relatedProductIds": ["product-kotak-811-007", "product-au-savings-005"],
+    "relatedArticleIds": ["article-zero-balance-001", "article-upi-safety-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-onecard-credit-009",
+    "slug": "onecard-metal-credit-card",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-onecard-credit-009",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "name": "OneCard Mobile-First Credit Card",
+    "provider": "FPL Technologies (Partner Banks)",
+    "category": "Credit Cards",
+    "categorySlug": "credit-cards",
+    "tagline": "App-controlled co-branded metal credit card with real-time spend controls and secured FD-backed option.",
+    "summary": "A mobile-first co-branded credit card issued in partnership with RBI-regulated banks, featuring instant digital card issuance, real-time transaction locks, and both unsecured and Fixed Deposit-backed pathways.",
+    "illustrativeNote": "Illustrative product summary. Credit approval, credit limits, and partner bank issuer depend on credit underwriting. Verify latest terms on OneCard's official website.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='520' cy='80' r='120' fill='%232563EB' opacity='0.3'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%231E293B' stroke='%2394A3B8' stroke-width='2'/><text x='84' y='108' font-family='sans-serif' font-size='24' font-weight='bold' fill='white' text-anchor='middle'>1C</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>OneCard Credit Card</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>App-First Controls • Unsecured &amp; FD-Backed Options</text></svg>",
+    "officialUrl": "https://www.getonecard.app",
+    "affiliateParams": {},
+    "keywords": ["onecard", "credit card", "metal card", "fd credit card", "credit score"],
+    "benefits": [
+      "Zero joining fee and zero annual maintenance fee on core card variant",
+      "Secured Fixed-Deposit-backed option available for users building credit history",
+      "Instant virtual card activation upon partner bank approval",
+      "Granular per-channel spend locks (online, contactless, international, ATM)"
+    ],
+    "features": [
+      "Real-time reward points tracking and direct statement redemption",
+      "In-app EMI conversion and statement split calculator",
+      "Swipe-to-pay bill settlement inside the OneCard app",
+      "Issued via partner scheduled commercial banks"
+    ],
+    "eligibility": [
+      "Indian resident aged 18+ with valid PAN and Aadhaar",
+      "Unsecured variant requires satisfactory credit score and income profile",
+      "Secured variant requires creating a lien-marked Fixed Deposit with partner bank"
+    ],
+    "feesAndCharges": [
+      { "item": "Joining & Annual Fee", "detail": "₹0 (Verify metal card replacement fee if closed early)" },
+      { "item": "Forex Markup", "detail": "Typically 1% + GST (Verify current partner bank MITC)" },
+      { "item": "Revolving Interest / Late Payment", "detail": "Applicable if total amount due is not paid by due date; see MITC" }
+    ],
+    "pros": [
+      "No annual fee structure on standard variant",
+      "Accessible FD-backed path for credit beginners",
+      "Strong real-time mobile card security controls"
+    ],
+    "considerations": [
+      "High revolving interest applies if bills are carried forward past the due date",
+      "Early closure within 6 months may attract a metal card issuance fee per MITC"
+    ],
+    "termsSummary": "Issued by partner banks under RBI Master Direction on Credit Card issuance. Read Most Important Terms & Conditions (MITC) before applying.",
+    "comparisonSpecs": {
+      "accountType": "Co-Branded Credit Card",
+      "minBalance": "N/A (FD option starts per bank minimum)",
+      "annualFee": "₹0",
+      "keyHighlight": "App-First Controls + FD Option",
+      "onboarding": "Digital KYC + Underwriting"
+    },
+    "relatedProductIds": ["product-navi-credit-004", "product-idfc-savings-006"],
+    "relatedArticleIds": ["article-credit-card-basics-001", "article-credit-score-001", "article-understanding-fees-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-navi-credit-004",
+    "slug": "navi-digital-credit-line",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-navi-credit-004",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "name": "Navi Digital Personal Credit & UPI",
+    "provider": "Navi Finserv Limited / Navi Technologies",
+    "category": "Credit Lines",
+    "categorySlug": "credit-lines",
+    "tagline": "Paperless digital credit assessment with transparent EMI schedules and integrated UPI.",
+    "summary": "A digital financial services platform offering paperless personal credit assessments through RBI-registered NBFC Navi Finserv alongside consumer UPI payments.",
+    "illustrativeNote": "Illustrative overview. Loan sanction, APR, processing fees, and tenure depend entirely on credit underwriting and RBI digital lending guidelines. Verify Key Fact Statement (KFS) prior to acceptance.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='500' cy='270' r='120' fill='%2310B981' opacity='0.24'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%2310B981'/><text x='84' y='108' font-family='sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'>NV</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>Navi Digital Credit &amp; UPI</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Paperless KYC • Key Fact Statement • Flexible Tenures</text></svg>",
+    "officialUrl": "https://navi.com",
+    "affiliateParams": {},
+    "keywords": ["navi", "credit line", "personal loan", "digital credit", "kfs", "emi"],
+    "benefits": [
+      "100% digital application flow without physical paperwork",
+      "Mandatory Key Fact Statement (KFS) displaying Annual Percentage Rate (APR) upfront",
+      "Flexible repayment tenure selection prior to disbursal",
+      "Direct bank-to-bank disbursal under RBI Digital Lending Guidelines"
+    ],
+    "features": [
+      "Instant eligibility check via PAN and KYC verification",
+      "In-app EMI amortization schedule and foreclosure options",
+      "Integrated Navi UPI payment interface"
+    ],
+    "eligibility": [
+      "Indian citizen aged 21–65 years with valid PAN and Aadhaar",
+      "Active bank account for NACH/e-Mandate setup",
+      "Subject to credit bureau score and internal underwriting policy"
+    ],
+    "feesAndCharges": [
+      { "item": "Annual Percentage Rate (APR)", "detail": "Risk-based range disclosed in Key Fact Statement before signing" },
+      { "item": "Processing Fee", "detail": "Disclosed upfront in KFS; deducted or billed per loan terms" },
+      { "item": "Late Payment / Bounce Charges", "detail": "Applicable on missed EMI dates per sanction letter" }
+    ],
+    "pros": [
+      "Clear upfront Key Fact Statement (KFS) disclosure",
+      "Fast paperless underwriting for eligible borrowers",
+      "Direct bank account disbursal"
+    ],
+    "considerations": [
+      "Personal credit carries significantly higher interest than secured loans",
+      "Missed EMIs directly impact CIBIL/Experian credit scores"
+    ],
+    "termsSummary": "Lending facilitated by RBI-registered NBFC under RBI Digital Lending Directions.",
+    "comparisonSpecs": {
+      "accountType": "Digital Personal Credit Facility",
+      "minBalance": "N/A",
+      "annualFee": "APR & Processing Fee per KFS",
+      "keyHighlight": "100% Paperless + Upfront KFS",
+      "onboarding": "Digital KYC + Bank Mandate"
+    },
+    "relatedProductIds": ["product-onecard-credit-009", "product-idfc-savings-006"],
+    "relatedArticleIds": ["article-credit-score-001", "article-understanding-fees-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-au-savings-005",
+    "slug": "au-small-finance-digital-savings",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-au-savings-005",
+    "shareEnabled": true,
+    "featured": true,
+    "active": true,
+    "name": "AU Digital Savings & Smart Yield Account",
+    "provider": "AU Small Finance Bank",
+    "category": "Smart Savings",
+    "categorySlug": "smart-savings",
+    "tagline": "Monthly interest payout savings account with tiered interest slabs and digital Video KYC onboarding.",
+    "summary": "A digital savings account from an RBI-scheduled Small Finance Bank featuring monthly interest credit cycles, tiered interest slabs, and integrated digital fixed deposits.",
+    "illustrativeNote": "Illustrative product summary. Interest rates are tiered by balance slab and subject to revision by AU Small Finance Bank. Verify latest slab rates on the official website.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='530' cy='85' r='125' fill='%2310B981' opacity='0.24'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%2310B981'/><text x='84' y='108' font-family='sans-serif' font-size='26' font-weight='bold' fill='white' text-anchor='middle'>AU</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>AU Digital Smart Savings</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Monthly Interest Credit • Tiered Slabs • DICGC Insured</text></svg>",
+    "officialUrl": "https://www.aubank.in",
+    "affiliateParams": {},
+    "keywords": ["au bank", "smart savings", "monthly interest", "small finance bank", "digital savings"],
+    "benefits": [
+      "Monthly interest payout into the savings account for faster compounding",
+      "Deposits insured up to ₹5,00,000 per depositor under DICGC norms",
+      "Paperless Video KYC onboarding via AU 0101 digital platform",
+      "Seamless booking of high-yield digital Fixed Deposits"
+    ],
+    "features": [
+      "AU 0101 mobile and internet banking suite",
+      "Customizable debit card spend limits and domestic/international toggles",
+      "Automated recurring deposit and goal-based savings jars",
+      "Zero-fee online IMPS, NEFT, RTGS, and UPI transfers"
+    ],
+    "eligibility": [
+      "Resident Indian individual aged 18 years and above",
+      "Original PAN card and Aadhaar linked to mobile number"
+    ],
+    "feesAndCharges": [
+      { "item": "Minimum Balance", "detail": "Varies by selected variant (AU Digital / AU Ivy / Royale); verify variant AMB" },
+      { "item": "Online Fund Transfers", "detail": "₹0 for NEFT, RTGS, IMPS, and UPI" },
+      { "item": "Debit Card Fee", "detail": "Depends on card tier chosen during onboarding" }
+    ],
+    "pros": [
+      "Monthly interest credit frequency",
+      "DICGC deposit insurance coverage up to ₹5 lakh",
+      "Modern AU 0101 mobile banking interface"
+    ],
+    "considerations": [
+      "Highest advertised interest slabs typically apply only to incremental balances above specific thresholds",
+      "Non-zero variants carry AMB requirements unless waived"
+    ],
+    "termsSummary": "Scheduled Commercial Bank regulated by RBI. Deposits covered by DICGC up to ₹5,00,000.",
+    "comparisonSpecs": {
+      "accountType": "Smart Yield Savings Account",
+      "minBalance": "Variant Dependent (₹0 – ₹25,000)",
+      "annualFee": "Card Tier Dependent",
+      "keyHighlight": "Monthly Interest Payouts",
+      "onboarding": "AU 0101 Video KYC"
+    },
+    "relatedProductIds": ["product-idfc-savings-006", "product-kotak-811-007"],
+    "relatedArticleIds": ["article-digital-savings-001", "article-digital-banking-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-idfc-savings-006",
+    "slug": "idfc-first-digital-savings",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-idfc-savings-006",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "name": "IDFC FIRST Bank Digital Savings Account",
+    "provider": "IDFC FIRST Bank Limited",
+    "category": "Smart Savings",
+    "categorySlug": "smart-savings",
+    "tagline": "Customer-first digital savings with monthly interest credits and zero-fee common banking services.",
+    "summary": "A full-service digital savings account known for transparent fee structures, monthly interest credits, and intuitive mobile wealth and cashflow tracking.",
+    "illustrativeNote": "Illustrative product summary. Verify exact Average Monthly Balance (AMB) requirements for the ₹10,000 vs ₹25,000 variants and latest interest slabs on IDFC FIRST Bank's official portal.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='510' cy='90' r='115' fill='%232563EB' opacity='0.28'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%232563EB'/><text x='84' y='108' font-family='sans-serif' font-size='22' font-weight='bold' fill='white' text-anchor='middle'>IDFC</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>IDFC FIRST Digital Savings</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Monthly Interest • Zero-Fee Common Services</text></svg>",
+    "officialUrl": "https://www.idfcfirstbank.com",
+    "affiliateParams": {},
+    "keywords": ["idfc first", "savings account", "monthly interest", "zero fee banking", "smart savings"],
+    "benefits": [
+      "Monthly interest credit directly into the savings account",
+      "Zero fees on common retail banking services (IMPS, NEFT, RTGS, SMS alerts, cheque book)",
+      "Clean mobile app with automated expense categorization",
+      "DICGC insured up to ₹5,00,000 per depositor"
+    ],
+    "features": [
+      "Instant online Video KYC opening",
+      "One-click Fixed Deposit and Recurring Deposit creation",
+      "Unified view of savings, credit cards, and investments",
+      "Dynamic debit card controls"
+    ],
+    "eligibility": [
+      "Resident Indian aged 18 years or older",
+      "Valid PAN and Aadhaar with linked mobile number"
+    ],
+    "feesAndCharges": [
+      { "item": "Minimum AMB Requirement", "detail": "₹10,000 or ₹25,000 depending on selected savings variant" },
+      { "item": "Common Digital Services", "detail": "₹0 (NEFT, RTGS, IMPS, SMS alerts)" },
+      { "item": "Non-Maintenance Charge", "detail": "Applicable if selected variant AMB is not maintained" }
+    ],
+    "pros": [
+      "Transparent zero-fee policy across routine banking transactions",
+      "Monthly interest credit cycle",
+      "Highly rated mobile banking user experience"
+    ],
+    "considerations": [
+      "Requires maintaining ₹10,000 or ₹25,000 AMB depending on variant",
+      "Interest rates are progressive across balance tiers"
+    ],
+    "termsSummary": "Scheduled Commercial Bank regulated by RBI. Subject to IDFC FIRST Bank Schedule of Charges.",
+    "comparisonSpecs": {
+      "accountType": "Full-Service Smart Savings",
+      "minBalance": "₹10,000 / ₹25,000 (Variant Based)",
+      "annualFee": "₹0 Common Banking Services",
+      "keyHighlight": "Zero-Fee Common Services + Monthly Interest",
+      "onboarding": "Digital Video KYC"
+    },
+    "relatedProductIds": ["product-au-savings-005", "product-kotak-811-007"],
+    "relatedArticleIds": ["article-digital-savings-001", "article-understanding-fees-001"],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "product-digital-gold-010",
+    "slug": "24k-digital-gold-vault-educational",
+    "contentType": "product",
+    "canonicalPath": "#/product/product-digital-gold-010",
+    "shareEnabled": true,
+    "featured": false,
+    "active": true,
+    "name": "24K Digital Gold Accumulation (Illustrative Guide)",
+    "provider": "Bullion Vault Partners (via Fintech Apps)",
+    "category": "Digital Gold",
+    "categorySlug": "digital-gold",
+    "tagline": "Fractional 24K 999-purity gold accumulation in insured vaults with transparent buy-sell spread awareness.",
+    "summary": "An informational overview of fractional 24K Digital Gold services offered via Indian fintech platforms in partnership with bullion refineries, allowing micro-accumulation starting from ₹10.",
+    "illustrativeNote": "Educational & illustrative category listing. Digital Gold is NOT regulated by SEBI or RBI in the same manner as Sovereign Gold Bonds (SGBs) or Gold ETFs. Review storage tenure limits and GST/spread costs carefully.",
+    "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'><rect width='640' height='360' fill='%23102A43'/><circle cx='520' cy='80' r='120' fill='%23F59E0B' opacity='0.22'/><rect x='48' y='64' width='72' height='72' rx='16' fill='%23D97706'/><text x='84' y='108' font-family='sans-serif' font-size='24' font-weight='bold' fill='white' text-anchor='middle'>24K</text><text x='48' y='190' font-family='sans-serif' font-size='28' font-weight='bold' fill='white'>24K Digital Gold Overview</text><text x='48' y='226' font-family='sans-serif' font-size='16' fill='%2394A3B8'>Fractional Bullion • 3% GST • Buy-Sell Spread Awareness</text></svg>",
+    "officialUrl": "https://www.sebi.gov.in",
+    "affiliateParams": {},
+    "keywords": ["digital gold", "24k gold", "bullion", "gold etf", "gst on gold", "spread"],
+    "benefits": [
+      "Low entry ticket size starting from ₹10 or ₹100",
+      "Backed by 24K 999-purity physical bullion stored in insured third-party vaults",
+      "Option to convert accumulated balance into minted gold coins or sell back at live quotes"
+    ],
+    "features": [
+      "Live market-linked buy and sell price quotes",
+      "Automated daily/weekly/monthly gold SIPs on partner apps",
+      "Doorstep physical coin delivery option (making & delivery fees apply)"
+    ],
+    "eligibility": [
+      "Indian resident with verified KYC on the host fintech application",
+      "PAN verification required for higher cumulative purchase thresholds"
+    ],
+    "feesAndCharges": [
+      { "item": "GST on Purchase", "detail": "3% Goods and Services Tax charged at the time of buying" },
+      { "item": "Buy-Sell Spread", "detail": "Typically 2% to 3.5% difference between buy quote and instant sell quote" },
+      { "item": "Vault Storage Tenure", "detail": "Free storage often capped (e.g., 5 years), after which storage fees or mandatory delivery/sale apply" }
+    ],
+    "pros": [
+      "Convenient micro-accumulation without physical locker worries",
+      "24/7 digital liquidity on host platforms"
+    ],
+    "considerations": [
+      "Combined 3% GST + ~3% spread means ~6% immediate hurdle before break-even",
+      "Unlike Gold ETFs or Gold Mutual Funds, Digital Gold is not directly regulated by SEBI",
+      "Vault storage caps typically require liquidation or coin delivery within 5 years"
+    ],
+    "termsSummary": "Educational overview. Compare Digital Gold against SEBI-regulated Gold ETFs and Gold Mutual Funds before allocating long-term capital.",
+    "comparisonSpecs": {
+      "accountType": "Fractional Bullion Vault Account",
+      "minBalance": "₹10 (Illustrative)",
+      "annualFee": "3% GST + ~2–3.5% Buy/Sell Spread",
+      "keyHighlight": "Micro-Accumulation (Check Spread & Regulation)",
+      "onboarding": "Host App KYC"
+    },
+    "relatedProductIds": ["product-au-savings-005", "product-idfc-savings-006"],
+    "relatedArticleIds": ["article-digital-gold-risks-001", "article-understanding-fees-001"],
+    "updatedAt": "2026-11-01"
+  }
+]
 
