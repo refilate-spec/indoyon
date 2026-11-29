@@ -1,1 +1,17 @@
+[
+  {
+    "id": "author-editorial-desk-001",
+    "name": "Digital Finance Hub Editorial Desk",
+    "role": "Fintech Research & Consumer Finance Team",
+    "bio": "Independent financial educators focused on transparent banking disclosures, RBI consumer protection frameworks, and practical digital money management.",
+    "credentials": "Editorial Review Board • Non-Advisory Educational Content"
+  },
+  {
+    "id": "author-payments-analyst-002",
+    "name": "Arjun Mehta",
+    "role": "Payments & Digital Banking Analyst",
+    "bio": "Covers Indian payment infrastructure, UPI safety standards, retail banking fee schedules, and consumer digital literacy.",
+    "credentials": "Payments Systems Researcher"
+  }
+]
 
